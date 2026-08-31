@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Suha ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sparkles"></div>
+
+<main class="app">
+<section class="screen active" id="screen1">
+  <div class="floating">🎀</div>
+  <p class="eyebrow">a tiny internet surprise</p>
+  <h1>Happy Birthday,<br><span>Suha ♡</span></h1>
+  <p class="sub">Someone made you a little journey.<br>And yes, you're required to click everything.</p>
+  <button class="primary" onclick="go(2)">Open your surprise ✨</button>
+  <div class="tiny-note">made with way too much love</div>
+</section>
+
+<section class="screen" id="screen2">
+  <p class="eyebrow">LEVEL 01</p>
+  <h2>Okay birthday girl…</h2>
+  <p class="sub">Catch 8 hearts before they disappear.<br>Easy. Probably. 💗</p>
+  <div class="game-box" id="heartGame">
+    <div class="score">Hearts: <b id="score">0</b> / 8</div>
+    <div class="timer">⏱ <b id="timer">15</b>s</div>
+  </div>
+  <p class="game-hint" id="gameHint">Click the hearts! ♡</p>
+  <button class="secondary hidden" id="gameNext" onclick="go(3)">I survived →</button>
+</section>
+
+<section class="screen" id="screen3">
+  <p class="eyebrow">LEVEL 02</p>
+  <h2>A little note for you 💌</h2>
+  <div class="envelope-wrap" onclick="openLetter()">
+    <div class="envelope" id="envelope">
+      <div class="flap"></div>
+      <div class="letter">
+        <p>Dear Suha,</p>
+        <p>Some people make ordinary days feel a little softer, funnier and brighter. You are one of those people.</p>
+        <p>I hope this year gives you ridiculous amounts of happiness, beautiful memories, good food, and every little thing you've been wishing for.</p>
+        <p>Happy birthday, my love. ♡</p>
+        <p class="sign">— from someone who loves you very much</p>
+      </div>
+    </div>
+  </div>
+  <p id="letterHint" class="game-hint">Tap the envelope 💌</p>
+  <button class="secondary hidden" id="letterNext" onclick="go(4)">Next surprise →</button>
+</section>
+
+<section class="screen" id="screen4">
+  <p class="eyebrow">LEVEL 03</p>
+  <h2>Choose your birthday destiny</h2>
+  <p class="sub">There is absolutely no wrong answer.<br>(There may be a wrong answer.)</p>
+  <div class="choices">
+    <button onclick="choice('cake')">🍰<span>Cake</span></button>
+    <button onclick="choice('gift')">🎁<span>Present</span></button>
+    <button onclick="choice('flower')">🌷<span>Flowers</span></button>
+  </div>
+  <div class="choice-result" id="choiceResult"></div>
+  <button class="secondary hidden" id="choiceNext" onclick="go(5)">One last thing →</button>
+</section>
+
+<section class="screen" id="screen5">
+  <p class="eyebrow">THE FINALE</p>
+  <div class="cake">🎂</div>
+  <h1 class="final-title">HAPPY BIRTHDAY<br><span>SUHA!!!</span></h1>
+  <p class="sub">May your year be soft, sparkly, chaotic in the best way,<br>and full of people who adore you.</p>
+  <button class="primary" onclick="celebrate()">Make it rain ✨</button>
+  <p class="final-message" id="finalMessage"></p>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
